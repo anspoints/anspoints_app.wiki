@@ -16,9 +16,9 @@ To interact with the backup system, you need:
 
 Step 1: Install the Heroku command line console by following the instructions [here](https://devcenter.heroku.com/articles/heroku-cli).
 
-Step 2: Open a console on your computer , e.g. Command Prompt on Windows (<kbd>Win+R</kbd> > "`cmd`" > <kbd>Enter</kbd>)
+Step 2: Open a console on your computer, e.g. Command Prompt on Windows (<kbd>Win+R</kbd> > "`cmd`" > <kbd>Enter</kbd>).
 
-Step 3: Type `heroku login` and follow the instructions onscreen to log in with the Heroku admin account
+Step 3: Type `heroku login` and follow the instructions on-screen to log in with the Heroku admin account.
 
 Step 4: Return to the console window.
 
